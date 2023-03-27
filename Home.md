@@ -9,4 +9,9 @@ BIG APOC CONCEPTs:
 * [MOD concept] Diversity: UFO crash missions enhancement
 * [MOD concept] Immersion: Missions enhancement
 
+    <details>
+        <summary>Spoiler code</summary>
+         A Computer Science Portal for Geeks
+    </details>     
+
 [Home](Home)
